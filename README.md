@@ -35,18 +35,6 @@ Focused on making complex AI concepts tangible through code.
 
 ---
 
-### 📊 Tech Stack
-
-```text
-Languages    JavaScript · TypeScript · Python · HTML/CSS
-Frontend     D3.js · Canvas API · Vue 3 · WebSockets
-Backend      Node.js · Express · REST APIs
-AI/ML        LLM Integration · Agent Orchestration · DAG Scheduling
-DevOps       Docker · GitHub Pages · Git/CI · Playwright
-```
-
----
-
 <p align="center">
     <img src="https://github-readme-stats.vercel.app/api?username=MrUnreal&show_icons=true&bg_color=06060e&title_color=8b5cf6&text_color=e4e4ef&icon_color=06b6d4&border_color=16183a&hide_border=false" height="165" />
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrUnreal&layout=compact&bg_color=06060e&title_color=8b5cf6&text_color=e4e4ef&border_color=16183a&hide_border=false" height="165" />
